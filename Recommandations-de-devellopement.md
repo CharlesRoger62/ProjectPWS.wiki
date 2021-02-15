@@ -1,0 +1,10 @@
+- Pertinence des formulaires/filtres et des graphes
+- Une branche unreviewed-changes qui permet au reviewer de relire le code avant de le mettre dans le main
+- Une approche par fonctionnalité de bout en bout pour que chacun puisse toucher au Front
+- Utilisation des web sockets possible
+- Code propre et bien organisé (pas de composant trop grand)
+- Gestion du projet bien organisée (Issues + wiki)
+- éviter les server side rendering (next, gatsby ...)
+- Wakatime (extension vscode pour compter le temps de devellopement)
+- Es Lint (extension vscode pour s'assurer que le code est propre)
+- Rainbow csv (pour mieux lire les fichiers csv)
