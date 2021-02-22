@@ -8,3 +8,7 @@
 - Wakatime (extension vscode pour compter le temps de devellopement)
 - Es Lint (extension vscode pour s'assurer que le code est propre)
 - Rainbow csv (pour mieux lire les fichiers csv)
+- End to End : -Back suivre archi d'exemple département (4 fichiers : test + controller + service + api)
+               -Front : activer tout les Loader (sont dans api) dans App et utiliser les données dans le différents composants avec des use Effect
+- Code agencé grâce à Es Lint (extension VS Code)
+- Mettre les context dans src/context
