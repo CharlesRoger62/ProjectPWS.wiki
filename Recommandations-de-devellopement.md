@@ -12,3 +12,4 @@
                -Front : activer tout les Loader (sont dans api) dans App et utiliser les données dans le différents composants avec des use Effect
 - Code agencé grâce à Es Lint (extension VS Code)
 - Mettre les context dans src/context
+- Utiliser les props types
