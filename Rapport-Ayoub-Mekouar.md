@@ -1,15 +1,3 @@
-Un document pdf (max 5 pages) qui contient : 
-Stratégie employée pour la gestion des versions avec Git
-Solutions choisies
--Préciser pourquoi
--Quelles sont les alternatives ?
-Difficultés rencontrées
--Impacts
--Solutions / Blocages
-Temps de développement / tâche
-Code
-Commenter une fonction ou un composant (max 100 lignes) que vous avez écrit et qui vous semble élégant ou optimal 
-Commenter une fonction ou un composant (max 100 lignes) que vous avez écrit et qui mériterait une optimisation ou amélioration
 # Identifiant Git Hub : Ayoub555555
 ## Taches effectuées : voir les issues => 
 - Afficher le Tableau des départements lors du clique sur un département front
@@ -64,7 +52,6 @@ Une alternative aurait été une architecture type MVC avec des objets. la notre
 Concernant le schema de la base de données nous avons eu pas mal de soucis car nous voulions que le schema "parent" connaisse l'"enfant". Ce qui n'aurait posé aucun probleme avec des inners join mais dans ce genre de BDD (type document) une architecture en clés étrangères permet à l'enfant de connaitre le parent et ainsi de mieux correspondre aux données CSV qui eux même sont des matrices (plus proche d'une table que d'un document).
 Une alternative aurait été de passer par un lookup (particularité de mangoose) afin d’accéder à une autre collection.
 ## Difficultés rencontrées 
-Difficultés:
 ###  le setState dans useEffect ce qui provoque des render infinis
 la solution est de bien lire la doc, les éviter au maximum ou en écrire plusieurs ou encore de créer une fonction constructor (cf departement-data-tab)
 l'impact est sur le temps de développement et surtout sur le moral car les tutoriels présents donnent des bouts de codes qui ne fonctionnent pas.
