@@ -64,68 +64,70 @@ Parfois pour les erreurs (surtout trop de re render) il est très dur de trouver
 ### Typage
 vu que les variables ne sont pas typées parfois dans les boucles on a du mal à identifier le type d'une variable notamment la variable qui fait office de compteur. l'impact est de devoir aller revérifier la valeur du compteur. une solution aurait été un meilleur recensement des types des variable comme tool tip dans l'IDE plutôt que any à chaque fois.
 ## Temps de développement / tâche
-### Jour inconnu
-revision de l'archi + es lint sur tout le code + explication de comment utiliser les query/param : 30 min
-15 min pour régler un soucis d'evenement on click sur région 
-15 min localisation bug 
-15 min revérification BDD car données manquantes après CSV
-15 min association des région à leur numero dans la BDD
-20 min etat avancement + petits problèmes de code
-2 heures à essayer de faire marcher setState dans useState alors que je faisais appel à une fonction asynchrone pour recuperer mes données depuis le back. j'ai réglé en mettant directement le code qui get dans le composant sans qu'il soit asynchrone avec un useState blocant ([] en second parametre); 1 heure pour essayer de faire marcher un premier composant de pagination car on ne peut voir toute la page d'un coup : bug d'affichage le haut n'apparait pas. 1h pour changer de composant de pagination et utiliser react boostrap pagination. 1 heure avec esl lint pour le back. 
-### 1/02/2021 : 3 heures choisir les données bien toutes les visualiser et les comprendre(g), avoir un objectif (g), modeliser les shémas des données (g)
-### 8/02/2021 4 heures sur installer react(p) + faire l'archi du back(g) et la modifier pour la rendre meilleure (meilleure requete avec foreign keys de jour dans region et de region dans dep)v (p) + commencer les controllers du back(jour + region) qui recup toutes données avec condition(jour/jour+numregion/jour+libregion) (p)+ schémas du back(g) (bien les expliquer et pourquoi definir des objets marche pas => definir foreign key en type primitifs) + issues 
-
-### 11/02/2021 : 2 heures sur modelisation front(g) + issues(p) +  methodologie des branches(p)+ methodologie de travail par fonctionnalités(g) + lerna(p) + directives/discussion à l'équipe concernant les branches et qui fait quoi(g) + revision archi systeme de fichiers (p)
-
-### 15/02/2021 : 1 heure pour repartition des taches. 5 min Router . 1 heure 30 pour ecrire le debut des différents composants de table 
-
-### 18/02/2021 : 1 h 30 pour regrouper toutes les branches dans la branche unreviewed-changes + régler les petits bugs + tests puis merge dans main. 1/2h d'avancement sur le composant tableau pour qu'il soit affiché. 
-1h pour faire le theming du composant en fonction du theme de l'application
-
-### 20/02/2021 : 6 heures, 3 heures pour faire le departement back (une erreur de syntaxe m'a pris 1h pour être trouvée). 1 heure de lecture doc MangoDB et architecture microservices avec Node, 1h d'avancement sur le composant Tableau au front. 1 heure de code review 
-
-### 23/02/2021 : 15 minute pour faire un loader séparé du composant + push tout les commit en veillant à les separer +rebase
-15 minutes pour les composants principaux du contact form 
-
-### 25/02/2021 : 1h30 heures pour faire le composant contact avec la libraire des profs. 1 h de discussion optimisation du composant Map.
-30 min de discution sur la démo
-2h30 pour faire un semblant d'authentification et une sécurité sur le mot de passe de l'envoi d'email 
-30 min pour régler les problemes liés à ce nouveau code 
--3 heures pour comprendre les useEffect et me rendre compte qu'il fallait faire une sorte de constructeur dans departement-data-tab + écriture du code 
--3 heures pour finir le pagination (coder le on Click et passer la bonne valeur)
--1h30 pour commencer les principaux composants de l'authentification
--1 heure pour régler certains bug d'affichage du composant contact + un peu de css 
-
-### 27/02/2021
--1 heure pour gérer des problèmes de commit
+### Jour inconnu : 
+-revision de l'archi + es lint sur tout le code + explication de comment utiliser les query/param : 30 min
+-15 min pour régler un soucis d'evenement on click sur région 
+-15 min localisation bug 
+-15 min revérification BDD car données manquantes après CSV
+-15 min association des région à leur numero dans la BDD
+-20 min etat avancement + petits problèmes de code
+-2 heures à essayer de faire marcher setState dans useState alors que je faisais appel à une fonction asynchrone pour recuperer mes données depuis le back. j'ai réglé en mettant directement le code qui get dans le composant sans qu'il soit asynchrone avec un useState blocant ([] en second parametre);
+- 1 heure pour essayer de faire marcher un premier composant de pagination car on ne peut voir toute la page d'un coup : bug d'affichage le haut n'apparait pas. 
+- 1h pour changer de composant de pagination et utiliser react boostrap pagination. 1 heure avec esl lint pour le back. 
+### 1/02/2021 : 
+- 3 heures choisir les données bien toutes les visualiser et les comprendre(g), avoir un objectif (g), modeliser les shémas des données (g)
+### 8/02/2021 : 
+- 4 heures sur installer react(p) + faire l'archi du back(g) et la modifier pour la rendre meilleure (meilleure requete avec foreign keys de jour dans region et de region dans dep)v (p) + commencer les controllers du back(jour + region) qui recup toutes données avec condition(jour/jour+numregion/jour+libregion) (p)+ schémas du back(g) (bien les expliquer et pourquoi definir des objets marche pas => definir foreign key en type primitifs) + issues 
+### 11/02/2021 : 
+- 2 heures sur modelisation front(g) + issues(p) +  methodologie des branches(p)+ methodologie de travail par fonctionnalités(g) + lerna(p) + directives/discussion à l'équipe concernant les branches et qui fait quoi(g) + revision archi systeme de fichiers (p)
+### 15/02/2021 : 
+- 1 heure pour repartition des taches. 5 min Router . 1 heure 30 pour ecrire le debut des différents composants de table 
+### 18/02/2021 : 
+- 1 h 30 pour regrouper toutes les branches dans la branche unreviewed-changes + régler les petits bugs + tests puis merge dans main. 1/2h d'avancement sur le composant tableau pour qu'il soit affiché. 
+- 1h pour faire le theming du composant en fonction du theme de l'application
+### 20/02/2021 : 
+-6 heures dont 3 heures pour faire le departement back (une erreur de syntaxe m'a pris 1h pour être trouvée). 1 heure de lecture doc MangoDB et architecture microservices avec Node, 1h d'avancement sur le composant Tableau au front. 1 heure de code review 
+### 23/02/2021 : 
+- 15 minute pour faire un loader séparé du composant + push tout les commit en veillant à les separer +rebase
+- 15 minutes pour les composants principaux du contact form 
+### 25/02/2021 : 
+- 1h30 heures pour faire le composant contact avec la libraire des profs. 1 h de discussion optimisation du composant Map.
+- 30 min de discution sur la démo
+- 2h30 pour faire un semblant d'authentification et une sécurité sur le mot de passe de l'envoi d'email 
+- 30 min pour régler les problemes liés à ce nouveau code 
+- 3 heures pour comprendre les useEffect et me rendre compte qu'il fallait faire une sorte de constructeur dans departement-data-tab + écriture du code 
+- 3 heures pour finir le pagination (coder le on Click et passer la bonne valeur)
+- 1h30 pour commencer les principaux composants de l'authentification
+- 1 heure pour régler certains bug d'affichage du composant contact + un peu de css 
+### 27/02/2021 : 
+- 1 heure pour gérer des problèmes de commit
 - 2 h pour rendre le tableau triable
--1/2 h sur le composant authentification pour la form 
--1/4 h pour rediriger du composant qui affiche les départements en carte vers le tableau 
+- 1/2 h sur le composant authentification pour la form 
+- 1/4 h pour rediriger du composant qui affiche les départements en carte vers le tableau 
 - 1 h pour rendre le composant d'authentification fonctionnel
-
 ### 28/02/2021 :
 - 3 heures de travail collectif sur les commit
 - 1 heures pour mettre authentification à la première page et mettre des boutons de redirection 
 - jusqu'à la fin de la journées des petites modifications
 
-environ 58 heures de travail sur le projet.
+environ 52 heures de travail sur le projet.
 
 ## Commenter une fonction ou un composant (max 100 lignes) que vous avez écrit et qui vous semble élégant ou optimal
 Dans departement-data-tab.js
-const useConstructor = (callBack = () => { }) => {
-    const hasBeenCalled = useRef(false);
-    if(hasBeenCalled.current) return;
-    callBack();
-    hasBeenCalled.current=true;
-}
+    const useConstructor = (callBack = () => { }) => {
+      const hasBeenCalled = useRef(false);
+      if(hasBeenCalled.current) return;
+      callBack();
+      hasBeenCalled.current=true;
+    }
 
-export const DepartementDataTab = (props) => {
-    let location = useLocation();
-    const [currentPart, setCurrentPart] = useState(0);
-    var [parts,setParts] = useState(new Map());
-    const [data,setData] = useState({});
-    const [sortType,setSortType] = useState(new Map());
-    const [forcerender,SetForceRender] = useState(true);
+    export const DepartementDataTab = (props) => {
+      let location = useLocation();
+      const [currentPart, setCurrentPart] = useState(0);
+      var [parts,setParts] = useState(new Map());
+      const [data,setData] = useState({});
+      const [sortType,setSortType] = useState(new Map());
+      const [forcerender,SetForceRender] = useState(true);
 
     useConstructor(() => {
         let data;
