@@ -162,7 +162,8 @@ Ce bout de code est pour moi le plus optimal. Souvent avec les hooks il est trè
 
 ## Commenter une fonction ou un composant (max 100 lignes) que vous avez écrit et qui mériterait une optimisation ou amélioration
 Dans departement-data-tab.js
-const handleSorting = (changingKey,index,newSortBy) =>{
+
+   const handleSorting = (changingKey,index,newSortBy) =>{
         let oldParts=parts;
         setSortType(newSortBy);
         let tableau = parts.get(currentPart);
@@ -184,7 +185,8 @@ Cette fonction passe à un composant enfant :
                     </thead>
 
 Dans le composant enfant : tab Header
-export const TabHeader = (props) => {
+
+  export const TabHeader = (props) => {
     const [sortBy,setSortBy] = useState(new Map());
 
     useEffect(() => {
