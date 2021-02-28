@@ -161,7 +161,7 @@ Dans departement-data-tab.js
 Ce bout de code est pour moi le plus optimal. Souvent avec les hooks il est très difficile de simuler le comportement d'un constructeur (comme avec les classes) sinon il faut passer par plusieurs useEffect qui départagent le code et qui sont souvent redondants ou encore initialiser dans le use State ce qui est vraiment moche et surtout s'il faut faire des calculs sur les données. Sans ce composant mon code aurait été bien plus dur à fournir (environ 3 heures pour essayer de le faire marcher avec les useEffect sans résultat probant. De plus cela permet des renders inutiles qui sont souvent monnaie courrante dans les hooks. Il démontre aussi assez l'utilisation de plusieurs types différents de hooks.
 
 ## Commenter une fonction ou un composant (max 100 lignes) que vous avez écrit et qui mériterait une optimisation ou amélioration
-Dans departement-data-tab.js
+Dans departement-data-tab.js :
 
    const handleSorting = (changingKey,index,newSortBy) =>{
         let oldParts=parts;
