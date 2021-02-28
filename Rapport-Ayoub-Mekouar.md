@@ -11,7 +11,7 @@ Code
 Commenter une fonction ou un composant (max 100 lignes) que vous avez écrit et qui vous semble élégant ou optimal 
 Commenter une fonction ou un composant (max 100 lignes) que vous avez écrit et qui mériterait une optimisation ou amélioration
 # Identifiant Git Hub : Ayoub555555
-## Taches efféctuées : voir les issues
+## Taches effectuées : voir les issues
 ## A propos du Git : 
 ### Nos branches : 
    -Main : production
